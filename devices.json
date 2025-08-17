@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ip15",
+    "name": "Apple iPhone 15 128GB (sample)",
+    "monthly": 27.78
+  },
+  {
+    "id": "s24",
+    "name": "Samsung Galaxy S24 (sample)",
+    "monthly": 26.39
+  },
+  {
+    "id": "px8",
+    "name": "Google Pixel 8 (sample)",
+    "monthly": 22.22
+  },
+  {
+    "id": "ip15pm",
+    "name": "iPhone 15 Pro Max 256GB (sample)",
+    "monthly": 33.34
+  },
+  {
+    "id": "s24u",
+    "name": "Samsung Galaxy S24 Ultra (sample)",
+    "monthly": 33.34
+  },
+  {
+    "id": "flip6",
+    "name": "Galaxy Z Flip6 (sample)",
+    "monthly": 29.17
+  },
+  {
+    "id": "fold6",
+    "name": "Galaxy Z Fold6 (sample)",
+    "monthly": 44.45
+  }
+]

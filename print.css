@@ -1,0 +1,5 @@
+/* Print only the quote result nicely */
+@page { margin: 14mm; }
+body * { visibility: hidden; }
+#dlgQuote, #dlgQuote * { visibility: visible; }
+#dlgQuote { position: static; inset: auto; box-shadow: none; border: none; }

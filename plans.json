@@ -1,0 +1,44 @@
+[
+  {
+    "id": "starter",
+    "name": "Unlimited Starter (sample)",
+    "base": 60.0,
+    "perLine": 50.0
+  },
+  {
+    "id": "extra",
+    "name": "Unlimited Extra (sample)",
+    "base": 70.0,
+    "perLine": 55.0
+  },
+  {
+    "id": "premium",
+    "name": "Unlimited Premium (sample)",
+    "base": 80.0,
+    "perLine": 60.0
+  },
+  {
+    "id": "prepaid15",
+    "name": "Prepaid 15GB (sample)",
+    "base": 40.0,
+    "perLine": 35.0
+  },
+  {
+    "id": "value",
+    "name": "Unlimited Value (sample)",
+    "base": 65.0,
+    "perLine": 52.0
+  },
+  {
+    "id": "biz-elite",
+    "name": "Business Elite (sample)",
+    "base": 85.0,
+    "perLine": 60.0
+  },
+  {
+    "id": "biz-shared",
+    "name": "Business Shared 10GB (sample)",
+    "base": 55.0,
+    "perLine": 25.0
+  }
+]
